@@ -37,3 +37,9 @@ Related SigmaOS **sigmaos** repositories:
 - [SigmaOS-amiga-screensaver](../SigmaOS-amiga-screensaver/README.md) — SigmaOS-amiga-screensaver
 - [SigmaOS-app-env](../SigmaOS-app-env/README.md) — SigmaOS-app-env
 - [SigmaOS-archs](../SigmaOS-archs/README.md) — SigmaOS-archs
+
+## Commands
+
+`sigmaos-dos` — DOS executable inspector.
+
+- `<file.exe|file.com>`
