@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dos-maintenance
-description: Maintain SigmaOS-dos (sigmaos): Maintain SigmaOS-dos implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-dos (sigmaos): Maintain SigmaOS-dos implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-dos Maintenance & Parity Skill
