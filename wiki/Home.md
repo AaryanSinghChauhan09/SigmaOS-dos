@@ -1,6 +1,6 @@
 # SigmaOS-dos
 
-SigmaOS -dos component.
+sigmaos-dos CLI — inspect a DOS executable.
 
 ## Overview
 
