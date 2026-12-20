@@ -1,5 +1,6 @@
 [component]
 name = "dos"
+description = "sigmaos-dos CLI — inspect a DOS executable"
 id = "sigmaos-dos"
 kind = "component"
 license = "GPL-3.0-or-later"
