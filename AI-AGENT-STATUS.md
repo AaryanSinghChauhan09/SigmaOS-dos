@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dos
 - **Description:** sigmaos-dos CLI — inspect a DOS executable
-- **Implementation:** Rust crate — 2 source file(s), ~291 LOC
+- **Implementation:** Rust — 2 source file(s), ~291 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
