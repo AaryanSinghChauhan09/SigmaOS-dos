@@ -1,6 +1,10 @@
 # Changelog
 
-## [0.1.0] - 2026-12-02
+## Unreleased
 
 ### Added
-- Initial SigmaOS SigmaOS-dos component
+
+- Add CONTRIBUTING.md (2026-12-02, `4ee4481`)
+- Add SECURITY.md (2026-12-02, `962e2c4`)
+- Add docs directory (2026-12-02, `d06693c`)
+- Add CHANGELOG.md (2026-12-02, `16c3227`)
