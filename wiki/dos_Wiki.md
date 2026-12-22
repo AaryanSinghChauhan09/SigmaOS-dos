@@ -6,7 +6,7 @@ sigmaos-dos CLI — inspect a DOS executable
 
 SigmaOS-dos is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-dos`
 
 **Depends on:** (none)
 
