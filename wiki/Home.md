@@ -1,10 +1,10 @@
 # SigmaOS-dos
 
-sigmaos-dos CLI — inspect a DOS executable.
+PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata.
 
 ## Overview
 
-`SigmaOS-dos` — sigmaos-dos CLI — inspect a DOS executable. It follows the fleet-wide
+`SigmaOS-dos` — PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

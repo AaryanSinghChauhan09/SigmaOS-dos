@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** sigmaos-dos CLI — inspect a DOS executable
+- **Description:** PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `dos` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

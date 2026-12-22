@@ -1,6 +1,6 @@
 [component]
 name = "dos"
-description = "sigmaos-dos CLI — inspect a DOS executable"
+description = "PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata"
 id = "sigmaos-dos"
 kind = "component"
 license = "GPL-3.0-or-later"

@@ -1,10 +1,10 @@
 # SigmaOS-dos Component Wiki
 
-sigmaos-dos CLI — inspect a DOS executable
+PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata
 
 ## Overview
 
-SigmaOS-dos is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-dos`
 
