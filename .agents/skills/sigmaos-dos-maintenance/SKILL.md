@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-dos` code, tests, manifests, or docum
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-dos" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
