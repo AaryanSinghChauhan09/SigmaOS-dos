@@ -15,4 +15,4 @@ provides = ["sigmaos-dos"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
