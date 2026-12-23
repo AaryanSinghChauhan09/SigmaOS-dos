@@ -1,5 +1,5 @@
 [component]
-name = "dos"
+name = "SigmaOS-dos"
 description = "PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata"
 id = "sigmaos-dos"
 kind = "component"
